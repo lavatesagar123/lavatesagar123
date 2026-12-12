@@ -150,19 +150,9 @@ I'm always open to collaborating on software development, backend engineering, d
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:141E30,50:243B55,100:7F5AF0&amp;height=220&amp;section=header&amp;text=SAGAR%20LAVATE&amp;fontSize=55&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20DATA%20%7C%20AI&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Sagar Lavate"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=7F5AF0&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Hello%2C+I%27m+Sagar+Lavate;Java+%26+Python+Developer;Building+Backend+Applications;Exploring+Data+%26+Artificial+Intelligence" alt="Typing SVG"/>
-
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/sagar-lavate/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
-</a>
 
-<a href="https://github.com/lavatesagar123">
-<img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
-</a>
 
 <a href="mailto:lavatesagar933@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
