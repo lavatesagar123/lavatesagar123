@@ -69,12 +69,6 @@
 ![Log Analysis](https://img.shields.io/badge/Log_Analysis-333333?style=for-the-badge&logo=elastic&logoColor=white)
 ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-0078D4?style=for-the-badge&logo=ifixit&logoColor=white)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=lavatesagar123&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=lavatesagar123&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=lavatesagar123&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
 # 📊 GitHub Analytics
 
 <div align="center">
