@@ -1,3 +1,40 @@
+👋 Hi, I'm Sagar Lavate
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Software+Engineer;Java+%26+Python+Backend+Developer;Full+Stack+Developer;Backend+%7C+Data+%7C+AI" alt="Typing SVG" />
+
+Building applications. Solving problems. Turning ideas into reality.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sagar-lavate/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/lavatesagar123"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:lavatesagar933@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+</div>
+
+💫 About Me
+
+I'm a Software Engineer interested in building reliable backend systems, full-stack applications, and data-driven solutions.
+
+💻 Working with Java, Spring Boot, Python and Django
+
+🌐 Building web applications and REST APIs using React.js and backend technologies
+
+🗄️ Interested in database design, SQL and backend architecture
+
+📊 Exploring data analytics with Power BI, Excel and Python
+
+🤖 Learning more about Artificial Intelligence and Machine Learning
+
+🛠️ Familiar with application support, production troubleshooting and Linux
+
+🌱 Currently exploring .NET Core, Cloud and DevOps
+
+
+
+
 # 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-lavate/)
