@@ -17,9 +17,6 @@ Building applications. Solving problems. Turning ideas into reality.
 ## 💫 About Me
 
 <div align="center">
-
-### 👋 Hello! I'm Sagar Lavate
-
 *Passionate about building scalable applications, solving real-world problems, and continuously exploring new technologies.*
 
 </div>
