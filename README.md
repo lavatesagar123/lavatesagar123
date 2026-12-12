@@ -89,11 +89,6 @@
 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=lavatesagar123&theme=redical&hide_border=true)
 
-
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=lavatesagar123&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
@@ -104,3 +99,30 @@
 [![](https://visitcount.itsvg.in/api?id=lavatesagar123&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+### ✍️ Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🤝 Top Contributed Repositories
+
+![](https://github-contributor-stats.vercel.app/api?username=lavatesagar123&limit=5&theme=radical&combine_all_yearly_contributions=true)
+
+### 📈 Profile Visitors
+
+![](https://visitcount.itsvg.in/api?id=lavatesagar123&icon=0&color=6)
+
+---
+
+### 💬 Let's Build Something Together!
+
+I'm always open to collaborating on software development, backend engineering, data analytics, and AI-related projects.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-lavate/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lavatesagar123)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lavatesagar933@gmail.com)
+
+---
+
+⭐️ From [lavatesagar123](https://github.com/lavatesagar123)
+
