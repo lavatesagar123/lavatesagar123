@@ -20,8 +20,6 @@ Building applications. Solving problems. Turning ideas into reality.
 
 ### 👋 Hello! I'm Sagar Lavate
 
-**Software Engineer | Backend Development | Data Analytics | AI**
-
 *Passionate about building scalable applications, solving real-world problems, and continuously exploring new technologies.*
 
 </div>
@@ -43,23 +41,6 @@ Building applications. Solving problems. Turning ideas into reality.
 **🚀 Learn Continuously • Build Creatively • Grow Consistently**
 
 </div>
-💫 About Me
-
-I'm a Software Engineer interested in building reliable backend systems, full-stack applications, and data-driven solutions.
-
-💻 Working with Java, Spring Boot, Python and Django
-
-🌐 Building web applications and REST APIs using React.js and backend technologies
-
-🗄️ Interested in database design, SQL and backend architecture
-
-📊 Exploring data analytics with Power BI, Excel and Python
-
-🤖 Learning more about Artificial Intelligence and Machine Learning
-
-🛠️ Familiar with application support, production troubleshooting and Linux
-
-🌱 Currently exploring .NET Core, Cloud and DevOps
 
 # 💻 Tech Stack:
 
