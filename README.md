@@ -1,7 +1,11 @@
-👋 Hi, I'm Sagar Lavate
-
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:141E30,50:243B55,100:7F5AF0&amp;height=220&amp;section=header&amp;text=SAGAR%20LAVATE&amp;fontSize=55&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20DATA%20%7C%20AI&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Sagar Lavate"/>
+
+</div>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:141E30,50:243B55,100:7F5AF0&amp;height=220&amp;section=header&amp;text=SAGAR%20LAVATE&amp;fontSize=55&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20DATA%20%7C%20AI&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Sagar Lavate"/>
+  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Software+Engineer;Java+%26+Python+Backend+Developer;Full+Stack+Developer;Backend+%7C+Data+%7C+AI" alt="Typing SVG" />
 
 Building applications. Solving problems. Turning ideas into reality.
