@@ -32,17 +32,6 @@ I'm a Software Engineer interested in building reliable backend systems, full-st
 
 🌱 Currently exploring .NET Core, Cloud and DevOps
 
-
-
-
-# 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-lavate/)
-
-[![Naukri](https://img.shields.io/badge/Naukri-Profile-0054A6?style=for-the-badge&logoColor=white)](https://www.naukri.com/mnjuser/profile)
-
-[![Email](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lavatesagar933@gmail.com)
-
 # 💻 Tech Stack:
 
 ### 🚀 Programming Languages
