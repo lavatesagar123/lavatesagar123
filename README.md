@@ -1,6 +1,15 @@
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/SagarLavate) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sagarlavate2025@gmail.com) 
+
+# 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-lavate/)
+
+[![Naukri](https://img.shields.io/badge/Naukri-Profile-0054A6?style=for-the-badge&logoColor=white)](https://www.naukri.com/mnjuser/profile)
+
+[![Email](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lavatesagar933@gmail.com)
+
 # 💻 Tech Stack:
 
 ### 🚀 Programming Languages
