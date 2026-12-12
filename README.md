@@ -145,23 +145,31 @@ I'm always open to collaborating on software development, backend engineering, d
 
 
 
-\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:7F5AF0&height=240&section=header&text=SAGAR%20LAVATE&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20DATA%20%7C%20AI&descSize=17&descAlignY=57&descColor=00F5FF](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:7F5AF0\&height=240\&section=header\&text=SAGAR%20LAVATE\&fontSize=56\&fontColor=ffffff\&fontAlignY=36\&animation=fadeIn\&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20DATA%20%7C%20AI\&descSize=17\&descAlignY=57\&descColor=00F5FF)" width="100%" alt="Sagar Lavate Header"/>
+<div align="center">
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:141E30,50:243B55,100:7F5AF0&amp;height=220&amp;section=header&amp;text=SAGAR%20LAVATE&amp;fontSize=55&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20DATA%20%7C%20AI&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Sagar Lavate"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=750&height=55&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=23\&duration=3000\&pause=1000\&color=00F5FF\&center=true\&vCenter=true\&width=750\&height=55\&lines=Hello%2C+I)'m+Sagar+Lavate+%F0%9F%91%8B;Java+%26+Python+Backend+Developer;Building+Scalable+Web+Applications;Turning+Data+Into+Insights+%F0%9F%93%8A;Exploring+Artificial+Intelligence+%F0%9F%A4%96" alt="Typing SVG"/>
+<br/>
 
-\<br/>\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=7F5AF0&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Hello%2C+I%27m+Sagar+Lavate;Java+%26+Python+Developer;Building+Backend+Applications;Exploring+Data+%26+Artificial+Intelligence" alt="Typing SVG"/>
 
-\<a href="[https://www.linkedin.com/in/sagar-lavate/](https://www.linkedin.com/in/sagar-lavate/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-7F5AF0?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-7F5AF0?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="[https://github.com/lavatesagar123](https://github.com/lavatesagar123)"> \<img src="[https://img.shields.io/badge/GITHUB-Follow-24292F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-24292F?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="mailto\:lavatesagar933\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-Contact-00BFA6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact-00BFA6?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+<br/><br/>
 
-\<br/>\<br/>
+<a href="https://www.linkedin.com/in/sagar-lavate/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<sub>💻 Code • 🧠 Learn • 🚀 Build • 📈 Grow\</sub>
+<a href="https://github.com/lavatesagar123">
+<img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+</a>
 
-\</div>
+<a href="mailto:lavatesagar933@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
+</a>
+
+</div>
+
 
 
 <!-- test Proudly created with GPRM ( https://gprm.itsvg.in ) -->
