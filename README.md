@@ -122,131 +122,144 @@ I'm always open to collaborating on software development, backend engineering, d
 
 
 <!-- test Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 👋 Hi, I'm Sagar Lavate
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/-Sagar%20Lavate-0F2027?style=for-the-badge&logo=github&logoColor=white" alt="Sagar Lavate" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Software+Engineer;Java+%26+Python+Backend+Developer;Full+Stack+Developer;Backend+%7C+Data+%7C+AI" alt="Typing SVG" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi,+I'm+Sagar+👋;Building+scalable+backend+systems;Turning+data+into+insights+📊;Exploring+AI+%26+Machine+Learning+🤖" alt="Typing SVG" />
-</a>
+**Building applications. Solving problems. Turning ideas into reality.**
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-lavate/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lavatesagar123)
-[![Naukri](https://img.shields.io/badge/Naukri-Profile-0054A6?style=for-the-badge&logoColor=white)](https://www.naukri.com/mnjuser/profile)
-[![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lavatesagar933@gmail.com)
+<a href="https://www.linkedin.com/in/sagar-lavate/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/lavatesagar123"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:lavatesagar933@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 💫 About Me
 
-- 🔭 Building **backend systems and web applications** with Java, Spring Boot and Django
-- 📊 Working with **data analytics and BI** using Power BI, Excel, Pandas and SQL
-- 🤖 Exploring **Artificial Intelligence and Machine Learning**
-- 🛠️ Experienced in **application support, troubleshooting and incident management**
-- 🌱 Currently learning **.NET Core** and cloud / DevOps practices
-- 💞️ Open to collaborating on **software development, backend, data and AI projects**
+I'm a Software Engineer interested in building reliable backend systems, full-stack applications, and data-driven solutions.
 
----
-
-## 💻 Tech Stack
-
-### 🚀 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🎨 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### ⚙️ Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST-A30000?style=for-the-badge&logo=django&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🗄️ Database & Architecture
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
-
-### 📊 Data Analytics & AI
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=tensorflow&logoColor=orange)
-
-### 🛠️ Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+- 💻 Working with **Java, Spring Boot, Python and Django**
+- 🌐 Building web applications and REST APIs using **React.js and backend technologies**
+- 🗄️ Interested in database design, SQL and backend architecture
+- 📊 Exploring data analytics with **Power BI, Excel and Python**
+- 🤖 Learning more about Artificial Intelligence and Machine Learning
+- 🛠️ Familiar with application support, production troubleshooting and Linux
+- 🌱 Currently exploring **.NET Core, Cloud and DevOps**
 
 ---
 
-## 🧰 Core Strengths
+## 🧑‍💻 Technology Stack
 
-| 🔧 Engineering | 📈 Analytics | 🛟 Operations |
-|---|---|---|
-| REST API design | Dashboards & reporting | Application support |
-| Microservices | Data cleaning & modelling | Incident management |
-| Database design | Power BI / DAX | ITIL practices |
-| Authentication & security | Exploratory data analysis | Log analysis & troubleshooting |
+### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### Backend Development
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+
+### Databases & Data
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square)
+
+### Data Analytics & AI
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
+
+### Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack |
+| Project | Description | Technologies |
 |---|---|---|
-| 🔗 **Project Name** | Short one-line description of what it does | Java, Spring Boot |
-| 🔗 **Project Name** | Short one-line description of what it does | Python, Django |
-| 🔗 **Project Name** | Short one-line description of what it does | Power BI, SQL |
+| [Healthcare SQL Analysis](https://github.com/lavatesagar123/Healthcare-SQL) | Healthcare data analysis using SQL | SQL |
+| [ATM Transactions Dashboard](https://github.com/lavatesagar123/ATM-Transactions-Analysis-Dashboard-Power-BI) | Transaction analysis and interactive dashboard | Power BI |
+| **Commercial LOS Backend** | Backend development and application support for a Commercial Loan Origination System | Java, Spring Boot, SQL |
+
+*Add links to your other public projects when ready. Keep private company code and confidential details out of public repositories.*
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub Analytics
 
 <div align="center">
 
-[![View Profile](https://img.shields.io/badge/View%20my-GitHub%20Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lavatesagar123)
-[![Repositories](https://img.shields.io/badge/Browse-Repositories-2496ED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lavatesagar123?tab=repositories)
-[![Stars](https://img.shields.io/badge/Check-Starred%20Repos-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/lavatesagar123?tab=stars)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lavatesagar123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=lavatesagar123&theme=tokyonight&hide_border=true" />
+
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavatesagar123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
 ---
 
-## 📫 Let's Connect
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-I'm always open to collaborating on **software development, backend engineering, data analytics and AI** projects.
+<img src="https://github-profile-trophy.vercel.app/?username=lavatesagar123&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-lavate/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lavatesagar933@gmail.com)
-[![Naukri](https://img.shields.io/badge/Naukri-Profile-0054A6?style=for-the-badge&logoColor=white)](https://www.naukri.com/mnjuser/profile)
+</div>
 
-<br/>
+---
 
-⭐ *Thanks for visiting my profile!* ⭐
+## 🌱 Currently Exploring
+
+- Advanced Java and Spring Boot
+- Backend Architecture and System Design
+- .NET Core
+- Docker and DevOps fundamentals
+- Data Engineering
+- AI and Machine Learning
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+**Interested in software development, backend engineering, data and AI collaborations.**
+
+<a href="https://www.linkedin.com/in/sagar-lavate/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:lavatesagar933@gmail.com"><img src="https://img.shields.io/badge/Gmail-Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=lavatesagar123&label=Profile%20Views&color=0e75b6&style=flat" />
+
+**⭐ Thanks for visiting my GitHub profile!**
 
 </div>
