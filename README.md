@@ -150,14 +150,6 @@ I'm always open to collaborating on software development, backend engineering, d
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:141E30,50:243B55,100:7F5AF0&amp;height=220&amp;section=header&amp;text=SAGAR%20LAVATE&amp;fontSize=55&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20DATA%20%7C%20AI&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Sagar Lavate"/>
 
-<br/><br/>
-
-
-
-<a href="mailto:lavatesagar933@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
-</a>
-
 </div>
 
 
